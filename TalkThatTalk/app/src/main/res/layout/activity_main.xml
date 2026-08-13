@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainScreen.MainActivity"
+    android:background="#D6BC27">
+
+    <FrameLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:id="@+id/screen"
+        android:layout_marginTop="50dp">
+
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/lcd"
+            android:src="@drawable/lcd"
+
+            />
+        <TextView
+            android:id="@+id/frequency"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/pixellari"
+            android:layout_marginTop="30dp"
+            android:layout_gravity="center_horizontal"
+            android:textColor="#514D49"
+            android:textSize="50dp"
+            />
+
+        <TextView
+            android:id="@+id/modeLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:fontFamily="@font/pixellari"
+            android:textColor="#514D49"
+            android:layout_marginTop="90dp"
+
+            android:textSize="20dp" />
+    </FrameLayout>
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:id="@+id/led"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/screen"
+        android:layout_marginTop="20dp"
+
+        />
+   <RelativeLayout
+       android:layout_width="match_parent"
+       android:layout_height="wrap_content"
+       android:id="@+id/buttons"
+       android:layout_below="@+id/screen"
+       android:gravity="center"
+       >
+
+       <com.example.talkthattalk.UI.CustomButton
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:layout_marginRight="10dp"
+           app:drawable_default="@drawable/changeup"
+           app:drawable_pressed="@drawable/changeup1"
+           android:id="@+id/up"
+
+           />
+
+       <com.example.talkthattalk.UI.CustomButton
+           android:id="@+id/speak"
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           android:layout_toRightOf="@+id/up"
+           android:layout_marginTop="80dp"
+           app:drawable_default="@drawable/speak"
+           app:drawable_pressed="@drawable/speak1" />
+       <com.example.talkthattalk.UI.CustomButton
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           app:drawable_default="@drawable/changedown"
+           app:drawable_pressed="@drawable/changedown1"
+           android:layout_below="@id/up"
+           android:id="@+id/down"
+           />
+       <com.example.talkthattalk.UI.CustomButton
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           app:drawable_default="@drawable/random"
+           app:drawable_pressed="@drawable/random1"
+           android:layout_toRightOf="@id/speak"
+           android:layout_marginLeft="10dp"
+           android:id="@+id/random"
+           />
+       <com.example.talkthattalk.UI.CustomButton
+           android:layout_width="wrap_content"
+           android:layout_height="wrap_content"
+           app:drawable_default="@drawable/mode"
+           app:drawable_pressed="@drawable/mode1"
+           android:layout_toRightOf="@id/speak"
+           android:layout_below="@id/random"
+           android:layout_marginLeft="10dp"
+           android:id="@+id/modes"
+           />
+
+   </RelativeLayout>
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/speaker"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@+id/buttons"
+        android:layout_marginTop="30dp"/>
+
+</RelativeLayout>
